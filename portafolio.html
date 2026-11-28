@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio por Sectores | AbiSolutions</title>
+  <meta name="description" content="Explora los sitios web y proyectos digitales de AbiSolutions organizados por sector o nicho." />
+  <link rel="icon" type="image/png" href="assets/img/logo-abisolutions.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Navegación -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="assets/img/logo-abisolutions.png" alt="AbiSolutions Logo" />
+      </a>
+
+      <div class="nav-right">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" data-es="Inicio" data-en="Home">Inicio</a></li>
+          <li><a href="index.html#servicios" data-es="Servicios" data-en="Services">Servicios</a></li>
+          <li><a href="portafolio.html" class="active-link" data-es="Portafolio" data-en="Portfolio">Portafolio</a></li>
+          <li><a href="index.html#contacto" class="btn-primary" data-es="Cotizar Proyecto" data-en="Get a Quote">Cotizar Proyecto</a></li>
+        </ul>
+
+        <button id="langToggle" class="lang-toggle" aria-label="Cambiar idioma / Switch language">
+          🌐 <span id="langLabel">EN</span>
+        </button>
+
+        <button id="menuToggle" class="menu-toggle" aria-label="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Encabezado Portafolio -->
+  <section class="hero portfolio-hero">
+    <div class="hero-content">
+      <span class="badge" data-es="CASOS Y PROYECTOS POR SECTOR" data-en="PROJECTS BY INDUSTRY & NICHE">CASOS Y PROYECTOS POR SECTOR</span>
+      <h1 data-es="Nuestro <span>Portafolio</span>" data-en="Our <span>Portfolio</span>">Nuestro <span>Portafolio</span></h1>
+      <p data-es="Sitios web, plataformas y demos organizados por sector o nicho. Filtra por industria o busca por nombre." data-en="Websites, platforms, and demos organized by sector or niche. Filter by industry or search by name.">
+        Sitios web, plataformas y demos organizados por sector o nicho. Filtra por industria o busca por nombre.
+      </p>
+    </div>
+  </section>
+
+  <!-- Filtros por Sector / Nicho -->
+  <section class="section">
+    <div class="portfolio-controls">
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-btn active" data-filter="all" data-es="Todos (35)" data-en="All (35)">Todos (35)</button>
+        <button class="filter-btn" data-filter="music" data-es="Música y Artistas" data-en="Music & Artists">Música y Artistas</button>
+        <button class="filter-btn" data-filter="health" data-es="Salud" data-en="Health">Salud</button>
+        <button class="filter-btn" data-filter="food" data-es="Gastronomía" data-en="Food & Dining">Gastronomía</button>
+        <button class="filter-btn" data-filter="fitness-edu" data-es="Fitness y Educación" data-en="Fitness & Education">Fitness y Educación</button>
+        <button class="filter-btn" data-filter="business" data-es="Negocios, Agencias y Tiendas" data-en="Business, Agencies & Stores">Negocios, Agencias y Tiendas</button>
+      </div>
+
+      <div class="portfolio-search">
+        <input type="text" id="portfolioSearch" data-placeholder-es="Buscar proyecto o sector..." data-placeholder-en="Search project or sector..." placeholder="Buscar proyecto o sector..." />
+      </div>
+    </div>
+
+    <div class="portfolio-grid" id="portfolioGrid">
+
+      <!-- MÚSICA Y ARTISTAS (13) -->
+      <article class="project-card" data-category="music">
+        <div class="project-top"><span class="cat-pill" data-es="Música y Artistas" data-en="Music & Artists">Música y Artistas</span></div>
+        <h3>17 Estudio</h3>
+        <p data-es="Sitio web para estudio y producción musical con enfoque en proyectos, audio y presencia digital." data-en="Website for music studio and production focused on projects, audio, and digital presence.">Sitio web para estudio y producción musical con enfoque en proyectos, audio y presencia digital.</p>
+        <a href="https://17-estudio.vercel.app" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="music">
+        <div class="project-top"><span class="cat-pill" data-es="Música y Artistas" data-en="Music & Artists">Música y Artistas</span></div>
+        <h3>El Compa Chalino</h3>
+        <p data-es="Sitio web oficial para artista con presencia musical, identidad visual y enlaces de contacto." data-en="Official artist website with music presence, visual identity, and contact links.">Sitio web oficial para artista con presencia musical, identidad visual y enlaces de contacto.</p>
+        <a href="https://juliocastro0357-dot.github.io/compa-chalino/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="music">
+        <div class="project-top"><span class="cat-pill" data-es="Música y Artistas" data-en="Music & Artists">Música y Artistas</span></div>
+        <h3>El Compa Chalino — Edición Demo</h3>
+        <p data-es="Prototipo web interactivo para presentación de sencillos, multimedia y promoción artística." data-en="Interactive web prototype for singles showcase, multimedia, and artist promotion.">Prototipo web interactivo para presentación de sencillos, multimedia y promoción artística.</p>
+        <a href="index.html#contacto" class="card-link" data-es="Solicitar demo similar →" data-en="Request similar demo →">Solicitar demo similar →</a>
+      </article>
+
+      <article class="project-card" data-category="music">
+        <div class="project-top"><span class="cat-pill" data-es="Música y Artistas" data-en="Music & Artists">Música y Artistas</span></div>
+        <h3>Grupo La Kaña</h3>
+        <p data-es="Sitio web para agrupación musical con sección de música, galería y contacto directo." data-en="Website for musical group featuring music section, gallery, and direct contact.">Sitio web para agrupación musical con sección de música, galería y contacto directo.</p>
+        <a href="https://juliocastro0357-dot.github.io/demo-grupo-la-kana/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="music">
+        <div class="project-top"><span class="cat-pill" data-es="Música y Artistas" data-en="Music & Artists">Música y Artistas</span></div>
+        <h3>Lalo El Tigre</h3>
+        <p data-es="Sitio web para proyecto musical con diseño adaptable a móvil y promoción de lanzamientos." data-en="Website for music project with mobile-ready design and release promotion.">Sitio web para proyecto musical con diseño adaptable a móvil y promoción de lanzamientos.</p>
+        <a href="https://juliocastro0357-dot.github.io/demo-lalo-el-tigre/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="music">
+        <div class="project-top"><span class="cat-pill" data-es="Música y Artistas" data-en="Music & Artists">Música y Artistas</span></div>
+        <h3>FM Entertainment</h3>
+        <p data-es="Plataforma web para promoción artística, catálogo de lanzamientos y contacto de booking." data-en="Web platform for artist promotion, release catalog, and booking inquiries.">Plataforma web para promoción artística, catálogo de lanzamientos y contacto de booking.</p>
+        <a href="https://juliocastro0357-dot.github.io/FMEntertainment/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="music">
+        <div class="project-top"><span class="cat-pill" data-es="Música y Artistas" data-en="Music & Artists">Música y Artistas</span></div>
+        <h3>FM Entertainment — Edición Corporativa</h3>
+        <p data-es="Propuesta web para sello/productora de entretenimiento musical y gestión de talento." data-en="Web proposal for music entertainment label/production and talent management.">Propuesta web para sello/productora de entretenimiento musical y gestión de talento.</p>
+        <a href="index.html#contacto" class="card-link" data-es="Solicitar demo similar →" data-en="Request similar demo →">Solicitar demo similar →</a>
+      </article>
+
+      <article class="project-card" data-category="music">
+        <div class="project-top"><span class="cat-pill" data-es="Música y Artistas" data-en="Music & Artists">Música y Artistas</span></div>
+        <h3>Los Perdidos de Sinaloa</h3>
+        <p data-es="Sitio web para agrupación regional mexicana con identidad visual, música y contratación." data-en="Website for regional Mexican band with visual identity, music, and booking.">Sitio web para agrupación regional mexicana con identidad visual, música y contratación.</p>
+        <a href="https://juliocastro0357-dot.github.io/Perdidos-De-Sinaloa-Demo/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="music">
+        <div class="project-top"><span class="cat-pill" data-es="Música y Artistas" data-en="Music & Artists">Música y Artistas</span></div>
+        <h3>RB Music</h3>
+        <p data-es="Sitio web para proyecto y catálogo musical con enfoque en artistas, lanzamientos y difusión." data-en="Website for music project and catalog focused on artists, releases, and promotion.">Sitio web para proyecto y catálogo musical con enfoque en artistas, lanzamientos y difusión.</p>
+        <a href="https://juliocastro0357-dot.github.io/RBMusic/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="music">
+        <div class="project-top"><span class="cat-pill" data-es="Música y Artistas" data-en="Music & Artists">Música y Artistas</span></div>
+        <h3>RMusic</h3>
+        <p data-es="Plataforma musical con identidad visual moderna, catálogo de artistas y experiencia responsiva." data-en="Music platform with modern visual identity, artist catalog, and responsive experience.">Plataforma musical con identidad visual moderna, catálogo de artistas y experiencia responsiva.</p>
+        <a href="https://r-music-zeta.vercel.app" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="music">
+        <div class="project-top"><span class="cat-pill" data-es="Música y Artistas" data-en="Music & Artists">Música y Artistas</span></div>
+        <h3>RMusic Publishing</h3>
+        <p data-es="Portal enfocado en administración editorial musical, catálogos, obras y servicios para compositores." data-en="Portal focused on music publishing, catalogs, works, and songwriter services.">Portal enfocado en administración editorial musical, catálogos, obras y servicios para compositores.</p>
+        <a href="https://r-music-publishing.vercel.app" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="music">
+        <div class="project-top"><span class="cat-pill" data-es="Música y Artistas" data-en="Music & Artists">Música y Artistas</span></div>
+        <h3>Sergio Mendivil</h3>
+        <p data-es="Sitio web para artista musical con presentación de carrera, lanzamientos y canales de contacto." data-en="Website for music artist showcasing career highlights, releases, and contact channels.">Sitio web para artista musical con presentación de carrera, lanzamientos y canales de contacto.</p>
+        <a href="https://sergio-mendivil.vercel.app" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="music">
+        <div class="project-top"><span class="cat-pill" data-es="Música y Artistas" data-en="Music & Artists">Música y Artistas</span></div>
+        <h3>Salvador Nieto</h3>
+        <p data-es="Sitio web de perfil artístico y presentación de contenido digital y musical." data-en="Artist profile website featuring digital and musical content presentation.">Sitio web de perfil artístico y presentación de contenido digital y musical.</p>
+        <a href="https://juliocastro0357-dot.github.io/Salvador-Nieto-Prueba/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <!-- SALUD (3) -->
+      <article class="project-card" data-category="health">
+        <div class="project-top"><span class="cat-pill" data-es="Salud" data-en="Health">Salud</span></div>
+        <h3>Dental Lahn</h3>
+        <p data-es="Sitio web para clínica y especialidad dental con información de tratamientos, confianza y contacto." data-en="Website for dental clinic and specialty featuring treatments, trust cues, and contact.">Sitio web para clínica y especialidad dental con información de tratamientos, confianza y contacto.</p>
+        <a href="https://dental-lahn-site.vercel.app" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="health">
+        <div class="project-top"><span class="cat-pill" data-es="Salud" data-en="Health">Salud</span></div>
+        <h3>Dra. Maricela Torres</h3>
+        <p data-es="Sitio web profesional médico con servicios especializados, ubicación y agendamiento directo." data-en="Professional medical website with specialist services, location, and direct booking.">Sitio web profesional médico con servicios especializados, ubicación y agendamiento directo.</p>
+        <a href="https://juliocastro0357-dot.github.io/dra-maricela-torres/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="health">
+        <div class="project-top"><span class="cat-pill" data-es="Salud" data-en="Health">Salud</span></div>
+        <h3>Sonrisas de Corazón</h3>
+        <p data-es="Proyecto web enfocado en salud bucal y atención cercana con diseño claro y accesible." data-en="Web project focused on dental health and patient care with clean, accessible design.">Proyecto web enfocado en salud bucal y atención cercana con diseño claro y accesible.</p>
+        <a href="index.html#contacto" class="card-link" data-es="Cotizar sitio médico →" data-en="Quote medical site →">Cotizar sitio médico →</a>
+      </article>
+
+      <!-- GASTRONOMÍA (4) -->
+      <article class="project-card" data-category="food">
+        <div class="project-top"><span class="cat-pill" data-es="Gastronomía" data-en="Food & Dining">Gastronomía</span></div>
+        <h3>Balcón del Zócalo</h3>
+        <p data-es="Sitio web gastronómico con presentación de platillos, ambiente, ubicación y contacto rápido." data-en="Dining website showcasing dishes, ambiance, location, and quick contact.">Sitio web gastronómico con presentación de platillos, ambiente, ubicación y contacto rápido.</p>
+        <a href="https://juliocastro0357-dot.github.io/balcon-del-zocalo/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="food">
+        <div class="project-top"><span class="cat-pill" data-es="Gastronomía" data-en="Food & Dining">Gastronomía</span></div>
+        <h3>Cenaduría Selecta</h3>
+        <p data-es="Propuesta web para negocio de comida tradicional con menú visual y contacto directo." data-en="Web proposal for traditional food spot with visual menu and direct contact.">Propuesta web para negocio de comida tradicional con menú visual y contacto directo.</p>
+        <a href="index.html#contacto" class="card-link" data-es="Cotizar sitio gastronómico →" data-en="Quote dining site →">Cotizar sitio gastronómico →</a>
+      </article>
+
+      <article class="project-card" data-category="food">
+        <div class="project-top"><span class="cat-pill" data-es="Gastronomía" data-en="Food & Dining">Gastronomía</span></div>
+        <h3>Loma 42 Bahía</h3>
+        <p data-es="Sitio web para concepto gastronómico y de experiencia con estética moderna y responsiva." data-en="Website for dining and experience concept with modern, responsive styling.">Sitio web para concepto gastronómico y de experiencia con estética moderna y responsiva.</p>
+        <a href="https://juliocastro0357-dot.github.io/loma-42-bahia/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="food">
+        <div class="project-top"><span class="cat-pill" data-es="Gastronomía" data-en="Food & Dining">Gastronomía</span></div>
+        <h3>Mariscos Inzunza</h3>
+        <p data-es="Página web para restaurante de mariscos con carta de especialidades, horarios y ubicación." data-en="Website for seafood restaurant featuring specialties menu, hours, and location.">Página web para restaurante de mariscos con carta de especialidades, horarios y ubicación.</p>
+        <a href="https://juliocastro0357-dot.github.io/mariscos-inzunza/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <!-- FITNESS Y EDUCACIÓN (4) -->
+      <article class="project-card" data-category="fitness-edu">
+        <div class="project-top"><span class="cat-pill" data-es="Fitness y Educación" data-en="Fitness & Education">Fitness y Educación</span></div>
+        <h3>Colegio Santee</h3>
+        <p data-es="Sitio web institucional educativo con oferta académica, valores y canales de admisión." data-en="Educational institutional website featuring academic programs, values, and admissions contact.">Sitio web institucional educativo con oferta académica, valores y canales de admisión.</p>
+        <a href="https://juliocastro0357-dot.github.io/colegio-santee/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="fitness-edu">
+        <div class="project-top"><span class="cat-pill" data-es="Fitness y Educación" data-en="Fitness & Education">Fitness y Educación</span></div>
+        <h3>Colegio Vanguardia</h3>
+        <p data-es="Plataforma informativa escolar enfocada en comunidad educativa, programas y atención a padres." data-en="School informational site focused on educational community, programs, and parent outreach.">Plataforma informativa escolar enfocada en comunidad educativa, programas y atención a padres.</p>
+        <a href="https://juliocastro0357-dot.github.io/colegio-vanguardia/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="fitness-edu">
+        <div class="project-top"><span class="cat-pill" data-es="Fitness y Educación" data-en="Fitness & Education">Fitness y Educación</span></div>
+        <h3>Herrera's Gym</h3>
+        <p data-es="Sitio web para gimnasio y acondicionamiento físico con planes, áreas de entrenamiento y contacto." data-en="Website for gym and fitness center featuring plans, training areas, and contact.">Sitio web para gimnasio y acondicionamiento físico con planes, áreas de entrenamiento y contacto.</p>
+        <a href="https://juliocastro0357-dot.github.io/herreras-gym/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="fitness-edu">
+        <div class="project-top"><span class="cat-pill" data-es="Fitness y Educación" data-en="Fitness & Education">Fitness y Educación</span></div>
+        <h3>Power Fitness MXL</h3>
+        <p data-es="Página web deportiva orientada a captación de socios, programas de entrenamiento y ubicación." data-en="Fitness website aimed at member acquisition, training programs, and location.">Página web deportiva orientada a captación de socios, programas de entrenamiento y ubicación.</p>
+        <a href="https://juliocastro0357-dot.github.io/power-fitness-mxl/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <!-- NEGOCIOS, AGENCIAS Y TIENDAS (11) -->
+      <article class="project-card" data-category="business">
+        <div class="project-top"><span class="cat-pill" data-es="Negocios, Agencias y Tiendas" data-en="Business, Agencies & Stores">Negocios, Agencias y Tiendas</span></div>
+        <h3>Cuenta Clara</h3>
+        <p data-es="Proyecto web enfocado en claridad financiera, organización y presentación de soluciones digitales." data-en="Web project focused on financial clarity, organization, and digital solution showcase.">Proyecto web enfocado en claridad financiera, organización y presentación de soluciones digitales.</p>
+        <a href="index.html#contacto" class="card-link" data-es="Cotizar proyecto →" data-en="Quote project →">Cotizar proyecto →</a>
+      </article>
+
+      <article class="project-card" data-category="business">
+        <div class="project-top"><span class="cat-pill" data-es="Negocios, Agencias y Tiendas" data-en="Business, Agencies & Stores">Negocios, Agencias y Tiendas</span></div>
+        <h3>CymaStudio</h3>
+        <p data-es="Sitio de agencia de diseño web, branding y marketing digital para negocios y artistas." data-en="Web design, branding, and digital marketing agency site for businesses and artists.">Sitio de agencia de diseño web, branding y marketing digital para negocios y artistas.</p>
+        <a href="https://juliocastro0357-dot.github.io/cymastudio-site/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="business">
+        <div class="project-top"><span class="cat-pill" data-es="Negocios, Agencias y Tiendas" data-en="Business, Agencies & Stores">Negocios, Agencias y Tiendas</span></div>
+        <h3>CymaStudio — Edición Corporativa</h3>
+        <p data-es="Arquitectura web de agencia con catálogo de soluciones digitales y canales de contacto." data-en="Agency web architecture featuring digital solution catalog and contact channels.">Arquitectura web de agencia con catálogo de soluciones digitales y canales de contacto.</p>
+        <a href="index.html#contacto" class="card-link" data-es="Cotizar proyecto →" data-en="Quote project →">Cotizar proyecto →</a>
+      </article>
+
+      <article class="project-card" data-category="business">
+        <div class="project-top"><span class="cat-pill" data-es="Negocios, Agencias y Tiendas" data-en="Business, Agencies & Stores">Negocios, Agencias y Tiendas</span></div>
+        <h3>EmyBrand</h3>
+        <p data-es="Sitio web de marca y agencia creativa con enfoque en identidad visual y estrategia de marca." data-en="Brand and creative agency website focused on visual identity and brand strategy.">Sitio web de marca y agencia creativa con enfoque en identidad visual y estrategia de marca.</p>
+        <a href="https://juliocastro0357-dot.github.io/EmyBrand/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="business">
+        <div class="project-top"><span class="cat-pill" data-es="Negocios, Agencias y Tiendas" data-en="Business, Agencies & Stores">Negocios, Agencias y Tiendas</span></div>
+        <h3>Fomento de Negocios Hermes</h3>
+        <p data-es="Sitio corporativo orientado a impulso empresarial, servicios y captación de clientes." data-en="Corporate website aimed at business growth, services, and client acquisition.">Sitio corporativo orientado a impulso empresarial, servicios y captación de clientes.</p>
+        <a href="https://juliocastro0357-dot.github.io/fomento-negocios-hermes/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="business">
+        <div class="project-top"><span class="cat-pill" data-es="Negocios, Agencias y Tiendas" data-en="Business, Agencies & Stores">Negocios, Agencias y Tiendas</span></div>
+        <h3>Kaz Creative</h3>
+        <p data-es="Proyecto web creativo enfocado en diseño visual, identidad y presentación de servicios." data-en="Creative web project focused on visual design, identity, and service presentation.">Proyecto web creativo enfocado en diseño visual, identidad y presentación de servicios.</p>
+        <a href="index.html#contacto" class="card-link" data-es="Cotizar proyecto →" data-en="Quote project →">Cotizar proyecto →</a>
+      </article>
+
+      <article class="project-card" data-category="business">
+        <div class="project-top"><span class="cat-pill" data-es="Negocios, Agencias y Tiendas" data-en="Business, Agencies & Stores">Negocios, Agencias y Tiendas</span></div>
+        <h3>Kaz Creative V2.0</h3>
+        <p data-es="Segunda iteración web creativa con estructura renovada y enfoque moderno." data-en="Second creative web iteration with refreshed structure and modern approach.">Segunda iteración web creativa con estructura renovada y enfoque moderno.</p>
+        <a href="index.html#contacto" class="card-link" data-es="Cotizar proyecto →" data-en="Quote project →">Cotizar proyecto →</a>
+      </article>
+
+      <article class="project-card" data-category="business">
+        <div class="project-top"><span class="cat-pill" data-es="Negocios, Agencias y Tiendas" data-en="Business, Agencies & Stores">Negocios, Agencias y Tiendas</span></div>
+        <h3>Portafolio Creativo</h3>
+        <p data-es="Portafolio web de muestra de proyectos, diseño y desarrollo digital." data-en="Web portfolio showcasing digital design and development projects.">Portafolio web de muestra de proyectos, diseño y desarrollo digital.</p>
+        <a href="https://juliocastro0357-dot.github.io/Portafolio/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+      <article class="project-card" data-category="business">
+        <div class="project-top"><span class="cat-pill" data-es="Negocios, Agencias y Tiendas" data-en="Business, Agencies & Stores">Negocios, Agencias y Tiendas</span></div>
+        <h3>R Music Manager</h3>
+        <p data-es="Interfaz web de gestión y organización para proyectos y operaciones musicales." data-en="Web interface for managing and organizing music projects and operations.">Interfaz web de gestión y organización para proyectos y operaciones musicales.</p>
+        <a href="index.html#contacto" class="card-link" data-es="Cotizar proyecto →" data-en="Quote project →">Cotizar proyecto →</a>
+      </article>
+
+      <article class="project-card" data-category="business">
+        <div class="project-top"><span class="cat-pill" data-es="Negocios, Agencias y Tiendas" data-en="Business, Agencies & Stores">Negocios, Agencias y Tiendas</span></div>
+        <h3>The Vault</h3>
+        <p data-es="Proyecto web de archivo, catálogo o repositorio digital con navegación limpia." data-en="Archive, catalog, or digital repository web project with clean navigation.">Proyecto web de archivo, catálogo o repositorio digital con navegación limpia.</p>
+        <a href="index.html#contacto" class="card-link" data-es="Cotizar proyecto →" data-en="Quote project →">Cotizar proyecto →</a>
+      </article>
+
+      <article class="project-card" data-category="business">
+        <div class="project-top"><span class="cat-pill" data-es="Negocios, Agencias y Tiendas" data-en="Business, Agencies & Stores">Negocios, Agencias y Tiendas</span></div>
+        <h3>XL Boutique</h3>
+        <p data-es="Sitio y tienda enfocada en moda y retail con vitrina de productos y contacto comercial." data-en="Fashion and retail focused site/store with product showcase and commercial contact.">Sitio y tienda enfocada en moda y retail con vitrina de productos y contacto comercial.</p>
+        <a href="https://juliocastro0357-dot.github.io/xl-boutique/" target="_blank" rel="noopener" class="card-link" data-es="Ver sitio →" data-en="Visit site →">Ver sitio →</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CTA Final -->
+  <div class="cta-wrapper">
+    <div class="cta-banner">
+      <h2 data-es="¿Quieres ver tu marca o proyecto en línea?" data-en="Want your brand or project live online?">¿Quieres ver tu marca o proyecto en línea?</h2>
+      <p data-es="Diseñamos sitios rápidos, modernos y enfocados en resultados para tu sector." data-en="We design fast, modern websites focused on results for your sector.">Diseñamos sitios rápidos, modernos y enfocados en resultados para tu sector.</p>
+      <a href="index.html#contacto" class="btn-white" data-es="Solicitar Cotización →" data-en="Request a Quote →">Solicitar Cotización →</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <img src="assets/img/logo-abisolutions.png" alt="AbiSolutions" style="height: 44px; margin-bottom: 1rem; background: white; padding: 6px 12px; border-radius: 10px;">
+        <p data-es="Soluciones integrales en desarrollo web, branding, marketing digital, inteligencia artificial y distribución musical." data-en="All-in-one solutions in web development, branding, digital marketing, artificial intelligence, and music distribution.">Soluciones integrales en desarrollo web, branding, marketing digital, inteligencia artificial y distribución musical.</p>
+      </div>
+      <div>
+        <h4 style="color: white; margin-bottom: 0.8rem;" data-es="Navegación" data-en="Navigation">Navegación</h4>
+        <a href="index.html" class="footer-link" data-es="Inicio" data-en="Home">Inicio</a>
+        <a href="index.html#servicios" class="footer-link" data-es="Los 13 Servicios" data-en="All 13 Services">Los 13 Servicios</a>
+        <a href="portafolio.html" class="footer-link" data-es="Portafolio por Sectores" data-en="Portfolio by Sector">Portafolio por Sectores</a>
+        <a href="index.html#newsletter" class="footer-link" data-es="Newsletter" data-en="Newsletter">Newsletter</a>
+      </div>
+      <div>
+        <h4 style="color: white; margin-bottom: 0.8rem;" data-es="Contacto" data-en="Contact">Contacto</h4>
+        <p style="margin-bottom:0.45rem;">contacto@abisolutions.mx</p>
+        <p data-es="Atención en México, EE. UU. e Internacional" data-en="Serving Mexico, USA & International Clients">Atención en México, EE. UU. e Internacional</p>
+      </div>
+    </div>
+    <div class="footer-bottom" data-es="© 2026 AbiSolutions. Todos los derechos reservados." data-en="© 2026 AbiSolutions. All rights reserved.">
+      © 2026 AbiSolutions. Todos los derechos reservados.
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
