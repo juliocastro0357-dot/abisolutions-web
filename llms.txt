@@ -1,0 +1,26 @@
+# AbiSolutions
+
+> Agencia digital especializada en desarrollo web, tiendas en línea, hosting y dominios, optimización SEO y soluciones integrales para negocios, marcas y artistas/disqueras.
+
+- Sitio principal: https://juliocastro0357-dot.github.io/abisolutions-web/
+- Contacto: contacto@abisolutions.mx
+- Cobertura: México, Estados Unidos e Internacional
+
+## Servicios Principales
+
+- [Página web](https://juliocastro0357-dot.github.io/abisolutions-web/pagina-web.html): Diseño web original, rápido y optimizado para Google y asistentes de IA, con entrega estimada en 15 días y actualizaciones gestionadas por nuestro equipo.
+- [Tienda en línea](https://juliocastro0357-dot.github.io/abisolutions-web/tienda-en-linea.html): Tienda WooCommerce con carrito de compras, pagos con tarjeta, débito y OXXO, control de inventario y envíos automáticos sin comisiones por venta.
+- [Hosting y dominios](https://juliocastro0357-dot.github.io/abisolutions-web/hosting-y-dominios.html): Hosting de alto rendimiento con respaldos diarios en otro centro de datos, correo con dominio propio, registro de dominios y soporte directo.
+- [Optimización SEO](https://juliocastro0357-dot.github.io/abisolutions-web/optimizacion-seo.html): Configuración con Rank Math, datos estructurados (Schema), optimización de velocidad y flujos con agentes de inteligencia artificial.
+
+## Paquetes Dedicados
+
+- [Presencia Web Pro](https://juliocastro0357-dot.github.io/abisolutions-web/presencia-web-pro.html): Sitio web profesional a medida con entrega en 15 días, diseño responsivo, conversión a WhatsApp, SEO técnico y soporte gestionado.
+- [E-Commerce + Crecimiento](https://juliocastro0357-dot.github.io/abisolutions-web/ecommerce-crecimiento.html): Tienda en línea en WooCommerce o Shopify con pagos, envíos, analítica y pixel para anuncios, sin comisiones de agencia por venta.
+- [Artistas y Disqueras 360°](https://juliocastro0357-dot.github.io/abisolutions-web/artistas-disqueras-360.html): Distribución musical global, sitio web oficial y Press Kit (EPK), Smart Links, identidad artística y estrategia en redes sociales.
+
+## Recursos Adicionales
+
+- [Portafolio](https://juliocastro0357-dot.github.io/abisolutions-web/portafolio.html): Proyectos y casos por sector.
+- [Preguntas Frecuentes (FAQ)](https://juliocastro0357-dot.github.io/abisolutions-web/faq.html): Respuestas sobre tiempos, dominios, pagos, mantenimiento y posicionamiento.
+- [Sitemap XML](https://juliocastro0357-dot.github.io/abisolutions-web/sitemap.xml): Mapa completo de URLs del sitio.
