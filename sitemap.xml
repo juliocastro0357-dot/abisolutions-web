@@ -5,6 +5,22 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://abisolutions.mx/pagina-web.html</loc>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://abisolutions.mx/tienda-en-linea.html</loc>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://abisolutions.mx/hosting-y-dominios.html</loc>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://abisolutions.mx/optimizacion-seo.html</loc>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://abisolutions.mx/presencia-web-pro.html</loc>
     <priority>0.8</priority>
   </url>
