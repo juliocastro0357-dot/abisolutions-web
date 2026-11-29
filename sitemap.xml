@@ -1,53 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://juliocastro0357-dot.github.io/abisolutions-web/artistas-disqueras-360.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://juliocastro0357-dot.github.io/abisolutions-web/ecommerce-crecimiento.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://juliocastro0357-dot.github.io/abisolutions-web/faq.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.70</priority>
-  </url>
-  <url>
-    <loc>https://juliocastro0357-dot.github.io/abisolutions-web/hosting-y-dominios.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.85</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://juliocastro0357-dot.github.io/abisolutions-web/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://juliocastro0357-dot.github.io/abisolutions-web/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://juliocastro0357-dot.github.io/abisolutions-web/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://juliocastro0357-dot.github.io/abisolutions-web/" />
     <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://juliocastro0357-dot.github.io/abisolutions-web/optimizacion-seo.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://juliocastro0357-dot.github.io/abisolutions-web/pagina-web.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://juliocastro0357-dot.github.io/abisolutions-web/portafolio.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://juliocastro0357-dot.github.io/abisolutions-web/presencia-web-pro.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.80</priority>
-  </url>
-  <url>
-    <loc>https://juliocastro0357-dot.github.io/abisolutions-web/tienda-en-linea.html</loc>
-    <lastmod>2026-11-28</lastmod>
-    <priority>0.85</priority>
   </url>
 </urlset>
