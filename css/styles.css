@@ -1069,3 +1069,15 @@ footer {
     max-width: 100%;
   }
 }
+
+/* Ajuste de tamaño del logotipo de AbiSolutions */
+header .logo img {
+  height: 54px;
+  width: auto;
+}
+
+@media (max-width: 600px) {
+  header .logo img {
+    height: 44px;
+  }
+}
