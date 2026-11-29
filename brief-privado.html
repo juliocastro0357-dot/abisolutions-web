@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brief de Proyecto | AbiSolutions</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="icon" type="image/png" href="assets/img/logo-abisolutions.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .brief-wrap {
+      max-width: 720px;
+      margin: 3rem auto 4.5rem;
+      padding: 0 1.25rem;
+    }
+    .brief-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: 0 14px 34px rgba(15, 23, 42, 0.07);
+    }
+    .brief-field {
+      margin-bottom: 1.25rem;
+    }
+    .brief-field label {
+      display: block;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 0.45rem;
+      font-size: 0.96rem;
+    }
+    .brief-field input,
+    .brief-field select,
+    .brief-field textarea {
+      width: 100%;
+      padding: 0.8rem 0.95rem;
+      border: 1px solid #cbd5e1;
+      border-radius: 12px;
+      font-family: inherit;
+      font-size: 0.96rem;
+      color: #0f172a;
+      background: #f8fafc;
+    }
+    .brief-field textarea {
+      min-height: 95px;
+      resize: vertical;
+    }
+    .btn-enviar-brief {
+      width: 100%;
+      padding: 0.95rem 1.5rem;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #4f46e5, #7c3aed);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+    .enviado-box {
+      display: none;
+      text-align: center;
+      padding: 2.5rem 1.5rem;
+    }
+    .enviado-box h2 {
+      color: #0f172a;
+      font-size: 1.6rem;
+      margin-bottom: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="brief-wrap">
+    <div class="brief-card">
+      <div id="formularioBrief">
+        <span class="badge" style="margin-bottom: 0.75rem;">ABISOLUTIONS • BRIEF DE PROYECTO</span>
+        <h1 style="font-size: 1.85rem; margin-bottom: 0.4rem;">Cuéntanos sobre tu proyecto</h1>
+        <p style="color: #475569; margin-bottom: 1.75rem;">Completa estos datos para preparar tu propuesta.</p>
+
+        <form id="briefForm">
+          <div class="brief-field">
+            <label for="nombreNegocio">1. Nombre de tu negocio, marca o proyecto artístico</label>
+            <input type="text" id="nombreNegocio" name="nombre_negocio" required />
+          </div>
+
+          <div class="brief-field">
+            <label for="giroClientes">2. ¿A qué se dedican y a qué tipo de clientes buscan atraer?</label>
+            <textarea id="giroClientes" name="giro_y_clientes" required></textarea>
+          </div>
+
+          <div class="brief-field">
+            <label for="servicioInteres">3. ¿Qué servicio o paquete te interesa más?</label>
+            <select id="servicioInteres" name="servicio_interes" required>
+              <option value="">Selecciona una opción</option>
+              <option value="Página web">Página web</option>
+              <option value="Tienda en línea">Tienda en línea</option>
+              <option value="Hosting y dominios">Hosting y dominios</option>
+              <option value="Optimización SEO">Optimización SEO</option>
+              <option value="Presencia Web Pro">Presencia Web Pro</option>
+              <option value="E-Commerce + Crecimiento">E-Commerce + Crecimiento</option>
+              <option value="Artistas y Disqueras 360°">Artistas y Disqueras 360°</option>
+            </select>
+          </div>
+
+          <div class="brief-field">
+            <label for="recursosActuales">4. ¿Ya cuentas con dominio, logotipo o materiales (fotos, textos, catálogo o música)?</label>
+            <textarea id="recursosActuales" name="recursos_actuales" required></textarea>
+          </div>
+
+          <div class="brief-field">
+            <label for="objetivoPrincipal">5. ¿Cuál es el objetivo principal de tu sitio o proyecto?</label>
+            <textarea id="objetivoPrincipal" name="objetivo_principal" required></textarea>
+          </div>
+
+          <div class="brief-field">
+            <label for="fechaReferencias">6. ¿Tienes alguna fecha estimada o referencias de páginas que te gusten?</label>
+            <textarea id="fechaReferencias" name="fecha_y_referencias"></textarea>
+          </div>
+
+          <button type="submit" class="btn-enviar-brief" id="btnSubmitBrief">Enviar información</button>
+        </form>
+      </div>
+
+      <div id="pantallaEnviado" class="enviado-box">
+        <h2>Información enviada</h2>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const WEBHOOK_OPCIONAL_URL = "";
+
+    document.getElementById("briefForm").addEventListener("submit", async function (e) {
+      e.preventDefault();
+      const btn = document.getElementById("btnSubmitBrief");
+      btn.disabled = true;
+      btn.textContent = "Enviando...";
+
+      const datos = {
+        nombre_negocio: document.getElementById("nombreNegocio").value.trim(),
+        giro_y_clientes: document.getElementById("giroClientes").value.trim(),
+        servicio_interes: document.getElementById("servicioInteres").value,
+        recursos_actuales: document.getElementById("recursosActuales").value.trim(),
+        objetivo_principal: document.getElementById("objetivoPrincipal").value.trim(),
+        fecha_y_referencias: document.getElementById("fechaReferencias").value.trim(),
+        fecha_envio: new Date().toISOString()
+      };
+
+      try {
+        await fetch("https://formsubmit.co/ajax/juliocastro0357@gmail.com", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Accept": "application/json"
+          },
+          body: JSON.stringify({
+            _subject: `Nuevo Brief AbiSolutions - ${datos.nombre_negocio}`,
+            ...datos
+          })
+        });
+
+        if (WEBHOOK_OPCIONAL_URL) {
+          await fetch(WEBHOOK_OPCIONAL_URL, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(datos)
+          });
+        }
+      } catch (err) {
+      }
+
+      document.getElementById("formularioBrief").style.display = "none";
+      document.getElementById("pantallaEnviado").style.display = "block";
+    });
+  </script>
+</body>
+</html>
