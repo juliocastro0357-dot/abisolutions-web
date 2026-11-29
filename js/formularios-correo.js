@@ -21,6 +21,32 @@
     return resp.json();
   }
 
+  function recolectarCampos(form, esNewsletter) {
+    const datos = {};
+    const campos = form.querySelectorAll("input, select, textarea");
+
+    campos.forEach((campo, idx) => {
+      const tipo = (campo.type || "").toLowerCase();
+      if (tipo === "submit" || tipo === "button" || tipo === "hidden") return;
+
+      const valor = String(campo.value || "").trim();
+      if (!valor) return;
+
+      let clave = (campo.name || campo.id || campo.placeholder || "").trim();
+      if (!clave) {
+        clave = tipo === "email" || esNewsletter ? "correo_newsletter" : `campo_${idx + 1}`;
+      }
+      datos[clave] = valor;
+    });
+
+    const emailInput = form.querySelector('input[type="email"]');
+    if (emailInput && String(emailInput.value || "").trim()) {
+      datos.correo_ingresado = String(emailInput.value).trim();
+    }
+
+    return datos;
+  }
+
   document.querySelectorAll("form").forEach((form) => {
     if (form.id === "briefForm") return;
 
@@ -28,7 +54,6 @@
       form.id === "newsletterForm" ||
       form.classList.contains("newsletter-form") ||
       (Boolean(form.querySelector('input[type="email"]')) &&
-        form.querySelectorAll("input, textarea, select").length <= 3 &&
         !form.querySelector("textarea"));
 
     form.addEventListener("submit", async (e) => {
@@ -41,13 +66,11 @@
         submitBtn.textContent = "Enviando...";
       }
 
-      const payload = {};
-      new FormData(form).forEach((valor, clave) => {
-        payload[clave || "campo"] = String(valor).trim();
-      });
+      const payload = recolectarCampos(form, esNewsletter);
+      const correoParaAsunto = payload.correo_ingresado || payload.email || payload.correo || "";
 
       const asunto = esNewsletter
-        ? "Nueva suscripción al Newsletter — AbiSolutions"
+        ? `Newsletter AbiSolutions — ${correoParaAsunto || "Nuevo suscriptor"}`
         : `Nuevo mensaje de contacto — ${payload.nombre || payload.name || "AbiSolutions"}`;
 
       try {
