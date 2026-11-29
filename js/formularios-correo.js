@@ -21,30 +21,25 @@
     return resp.json();
   }
 
-  function recolectarCampos(form, esNewsletter) {
-    const datos = {};
-    const campos = form.querySelectorAll("input, select, textarea");
+  function extraerTextoIngresado(form) {
+    const elementos = Array.from(form.querySelectorAll("input, textarea, select"));
+    const capturados = {};
+    const listaValores = [];
 
-    campos.forEach((campo, idx) => {
-      const tipo = (campo.type || "").toLowerCase();
+    elementos.forEach((el, i) => {
+      const tipo = (el.type || "").toLowerCase();
       if (tipo === "submit" || tipo === "button" || tipo === "hidden") return;
 
-      const valor = String(campo.value || "").trim();
+      const valor = String(el.value || "").trim();
       if (!valor) return;
 
-      let clave = (campo.name || campo.id || campo.placeholder || "").trim();
-      if (!clave) {
-        clave = tipo === "email" || esNewsletter ? "correo_newsletter" : `campo_${idx + 1}`;
-      }
-      datos[clave] = valor;
+      const etiqueta = (el.name || el.id || el.placeholder || `texto_${i + 1}`).trim();
+      capturados[etiqueta] = valor;
+      listaValores.push(`${etiqueta}: ${valor}`);
     });
 
-    const emailInput = form.querySelector('input[type="email"]');
-    if (emailInput && String(emailInput.value || "").trim()) {
-      datos.correo_ingresado = String(emailInput.value).trim();
-    }
-
-    return datos;
+    capturados.texto_escrito_por_cliente = listaValores.join(" | ") || "(vacío)";
+    return capturados;
   }
 
   document.querySelectorAll("form").forEach((form) => {
@@ -53,30 +48,33 @@
     const esNewsletter =
       form.id === "newsletterForm" ||
       form.classList.contains("newsletter-form") ||
-      (Boolean(form.querySelector('input[type="email"]')) &&
-        !form.querySelector("textarea"));
+      (Boolean(form.querySelector('input[type="email"]')) && !form.querySelector("textarea"));
 
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
       const submitBtn = form.querySelector('button[type="submit"], input[type="submit"]');
       const textoOriginal = submitBtn ? submitBtn.textContent : "";
 
+      const datosIngresados = extraerTextoIngresado(form);
+      const primerValor =
+        datosIngresados.email ||
+        datosIngresados.correo ||
+        Object.values(datosIngresados)[0] ||
+        "";
+
       if (submitBtn) {
         submitBtn.disabled = true;
         submitBtn.textContent = "Enviando...";
       }
 
-      const payload = recolectarCampos(form, esNewsletter);
-      const correoParaAsunto = payload.correo_ingresado || payload.email || payload.correo || "";
-
       const asunto = esNewsletter
-        ? `Newsletter AbiSolutions — ${correoParaAsunto || "Nuevo suscriptor"}`
-        : `Nuevo mensaje de contacto — ${payload.nombre || payload.name || "AbiSolutions"}`;
+        ? `Newsletter AbiSolutions — ${primerValor || "Nuevo envío"}`
+        : `Contacto AbiSolutions — ${datosIngresados.nombre || datosIngresados.name || primerValor || "Nuevo mensaje"}`;
 
       try {
         await enviarACorreo(asunto, {
           tipo_formulario: esNewsletter ? "newsletter" : "contacto",
-          ...payload
+          ...datosIngresados
         });
         form.reset();
         mostrarAviso(form, esNewsletter ? "¡Listo! Quedaste suscrito." : "Mensaje enviado.");
